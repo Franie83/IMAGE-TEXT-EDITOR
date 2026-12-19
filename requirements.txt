@@ -1,0 +1,9 @@
+﻿pillow
+easyocr
+numpy
+opencv-python-headless
+pdf2docx
+pyttsx3
+vosk
+sounddevice
+scipy
